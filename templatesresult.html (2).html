@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analysis Result</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="bg-light">
+
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="card shadow">
+                    <div class="card-header bg-info text-white text-center">
+                        <h3>📋 Analysis Result</h3>
+                    </div>
+                    <div class="card-body">
+                        
+                        <div class="alert alert-secondary" role="alert">
+                            <strong>Input Text:</strong><br>
+                            {{ original_text }}
+                        </div>
+
+                        <h4 class="text-center mt-4">Predicted Category:</h4>
+                        <div class="text-center my-3">
+                            <span class="badge bg-primary fs-4 p-3">{{ prediction }}</span>
+                        </div>
+
+                        <div class="text-center mt-3">
+                            <p class="text-muted">Model Confidence:</p>
+                            <div class="progress" style="height: 25px;">
+                                <div class="progress-bar bg-success" role="progressbar" style="width: {{ confidence }}%;">
+                                    {{ confidence }}%
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="d-grid mt-4">
+                            <a href="/" class="btn btn-outline-secondary">Analyze Another Report</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+Medical-Report-Analyzer/
+│
+├── app.py                # Main Flask application
+├── train_model.py        # Script to train and save the model
+├── model.pkl             # Saved trained model (generated after running train_model.py)
+├── dataset.csv           # Sample data
+├── requirements.txt      # Dependencies
+│
+├── templates/
+│   ├── index.html       # Input form
+│   └── result.html      # Prediction result
+│
+└── static/
+    └── style.css         # Custom CSS
